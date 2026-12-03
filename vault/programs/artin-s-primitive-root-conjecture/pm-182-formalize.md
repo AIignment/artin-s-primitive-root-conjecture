@@ -4,7 +4,7 @@ type: step
 program: "artin-s-primitive-root-conjecture"
 title: "Formalize Artin's primitive root conjecture in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/artin-s-primitive-root-conjecture/#step-pm-182-
 tags:
   - agihome/step
   - agihome/program/artin-s-primitive-root-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Artin's primitive root conjecture in Lean 4
 
-Program: [[programs/artin-s-primitive-root-conjecture/index|Artin's primitive root conjecture]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/artin-s-primitive-root-conjecture/index|Artin's primitive root conjecture]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Artin's
 ### Unlocks
 
 - [[programs/artin-s-primitive-root-conjecture/pm-182-frontier|Map barriers, subcases & attack frontier for Artin's primitive root conjecture]]
+- [[programs/artin-s-primitive-root-conjecture/frt_c066b360b71e|Push the frontier: Artin's primitive root conjecture]]
 
 <!-- agihome:end -->
 

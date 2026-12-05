@@ -6,7 +6,7 @@ title: "Formalize Artin's primitive root conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/artin-s-primitive-root-conjecture/#step-pm-182-formalize"

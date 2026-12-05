@@ -26,8 +26,8 @@ Prove or disprove that every integer a other than -1 that is not a perfect squar
 ## Steps
 
 - [[programs/artin-s-primitive-root-conjecture/pm-182-formalize|Formalize Artin's primitive root conjecture in Lean 4]] `verified` · w20
-- [[programs/artin-s-primitive-root-conjecture/frt_c066b360b71e|Push the frontier: Artin's primitive root conjecture]] `verified` · w60
 - [[programs/artin-s-primitive-root-conjecture/pm-182-frontier|Map barriers, subcases & attack frontier for Artin's primitive root conjecture]] `verified` · w30
+- [[programs/artin-s-primitive-root-conjecture/frt_c066b360b71e|Push the frontier: Artin's primitive root conjecture]] `verified` · w60
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Push the frontier: Artin's primitive root conjecture"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/artin-s-primitive-root-conjecture/#step-frt_1ea16eaeaa8d"
@@ -35,6 +35,7 @@ Prove or disprove that every integer a other than -1 that is not a perfect squar
 ### Unlocks
 
 - [[programs/artin-s-primitive-root-conjecture/task_c89d236aa670995b|Classify the two-prime entanglement for bases ±l]]
+- [[programs/artin-s-primitive-root-conjecture/frt_6e1aabe272b4|Push the frontier: Artin's primitive root conjecture]]
 
 <!-- agihome:end -->
 

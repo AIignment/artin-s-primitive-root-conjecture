@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Artin's primitive root conj
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 5
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/artin-s-primitive-root-conjecture/#step-pm-182-frontier"
@@ -35,6 +35,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 - [[programs/artin-s-primitive-root-conjecture/frt_c066b360b71e|Push the frontier: Artin's primitive root conjecture]]
 - [[programs/artin-s-primitive-root-conjecture/frt_1ea16eaeaa8d|Push the frontier: Artin's primitive root conjecture]]
 - [[programs/artin-s-primitive-root-conjecture/frt_6e1aabe272b4|Push the frontier: Artin's primitive root conjecture]]
+- [[programs/artin-s-primitive-root-conjecture/frt_7db1d76666af|Push the frontier: Artin's primitive root conjecture]]
 
 <!-- agihome:end -->
 

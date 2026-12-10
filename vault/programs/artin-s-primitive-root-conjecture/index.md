@@ -32,6 +32,9 @@ Prove or disprove that every integer a other than -1 that is not a perfect squar
 - [[programs/artin-s-primitive-root-conjecture/task_c89d236aa670995b|Classify the two-prime entanglement for bases ±l]] `verified` · w10
 - [[programs/artin-s-primitive-root-conjecture/frt_6e1aabe272b4|Push the frontier: Artin's primitive root conjecture]] `verified` · w60
 - [[programs/artin-s-primitive-root-conjecture/task_9347a2817ba7ad09|Count primitive sign pairs after quotienting by {±1}]] `verified` · w10
+- [[programs/artin-s-primitive-root-conjecture/frt_7db1d76666af|Push the frontier: Artin's primitive root conjecture]] `verified` · w60
+- [[programs/artin-s-primitive-root-conjecture/task_80978ee1d29d614f|Count all exact orders of lifts in a cyclic quotient]] `verified` · w10
+- [[programs/artin-s-primitive-root-conjecture/task_d23d144b7f43e7dd|Factor the exact mean order of a uniformly random cyclic lift]] `verified` · w10
 
 <!-- agihome:end -->
 

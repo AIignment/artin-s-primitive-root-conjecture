@@ -6,7 +6,7 @@ title: "Push the frontier: Artin's primitive root conjecture"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/artin-s-primitive-root-conjecture/#step-frt_6e1aabe272b4"
@@ -37,6 +37,7 @@ Prove or disprove that every integer a other than -1 that is not a perfect squar
 ### Unlocks
 
 - [[programs/artin-s-primitive-root-conjecture/task_9347a2817ba7ad09|Count primitive sign pairs after quotienting by {±1}]]
+- [[programs/artin-s-primitive-root-conjecture/frt_7db1d76666af|Push the frontier: Artin's primitive root conjecture]]
 
 <!-- agihome:end -->
 
